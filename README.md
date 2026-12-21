@@ -1,6 +1,4 @@
-Here is a ready-to-paste `README.md` with clean formatting, LaTeX math compatible with GitHub's native renderer, plus a **Simple Explanation** and a **Core Question** for each of the 10 conjectures.
 
-```markdown
 # 10 Cross-Family Conjectures from `openai/math`
 
 A collection of **10 original, cross-family research conjectures** synthesized from the intersections of the 756 manuscripts and 381 result families published in [`openai/math`](https://github.com/openai/math) (December 2026 release).
@@ -136,4 +134,3 @@ A collection of **10 original, cross-family research conjectures** synthesized f
 * For **#10**, parse the token lengths of paired `.tex` and `.lean` files directly from `openai/math` to plot $\rho(F)$ by mathematical subfield.
 * Formalize weaker toy versions of **#3**, **#5**, or **#7** in Lean 4.
 
-```
